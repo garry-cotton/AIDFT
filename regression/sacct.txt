@@ -1,0 +1,32 @@
+       JobID    JobName   Priority              Submit               Start      State  Partition 
+------------ ---------- ---------- ------------------- ------------------- ---------- ---------- 
+644150       interacti+    1925556 2023-09-06T23:17:57 2023-09-06T23:17:58    TIMEOUT  gpu-devel 
+644150.inte+ interacti+            2023-09-06T23:17:58 2023-09-06T23:17:58  CANCELLED            
+644150.exte+     extern            2023-09-06T23:17:58 2023-09-06T23:17:58  COMPLETED            
+644167       interacti+    1925556 2023-09-07T00:27:51 2023-09-07T00:27:52  COMPLETED  gpu-devel 
+644167.inte+ interacti+            2023-09-07T00:27:52 2023-09-07T00:27:52  COMPLETED            
+644167.exte+     extern            2023-09-07T00:27:52 2023-09-07T00:27:52  COMPLETED            
+644168       interacti+     925656 2023-09-07T01:11:08 2023-09-07T01:11:09  COMPLETED    compute 
+644168.inte+ interacti+            2023-09-07T01:11:09 2023-09-07T01:11:09  COMPLETED            
+644168.exte+     extern            2023-09-07T01:11:09 2023-09-07T01:11:09  COMPLETED            
+644169       run.ou.ca+     925656 2023-09-07T01:22:47 2023-09-07T10:30:04  COMPLETED        gpu 
+644169.batch      batch            2023-09-07T10:30:04 2023-09-07T10:30:04  COMPLETED            
+644169.exte+     extern            2023-09-07T10:30:04 2023-09-07T10:30:04  COMPLETED            
+644170       run.wiene+     925656 2023-09-07T01:22:53 2023-09-07T10:30:04  COMPLETED        gpu 
+644170.batch      batch            2023-09-07T10:30:04 2023-09-07T10:30:04  COMPLETED            
+644170.exte+     extern            2023-09-07T10:30:04 2023-09-07T10:30:04  COMPLETED            
+644171       run.ou.ca+     925657 2023-09-07T01:23:01 2023-09-07T10:30:04     FAILED        gpu 
+644171.batch      batch            2023-09-07T10:30:04 2023-09-07T10:30:04     FAILED            
+644171.exte+     extern            2023-09-07T10:30:04 2023-09-07T10:30:04  COMPLETED            
+644172       run.wiene+     925657 2023-09-07T01:23:06 2023-09-07T10:30:04  COMPLETED        gpu 
+644172.batch      batch            2023-09-07T10:30:04 2023-09-07T10:30:04  COMPLETED            
+644172.exte+     extern            2023-09-07T10:30:04 2023-09-07T10:30:04  COMPLETED            
+644339       interacti+     925656 2023-09-07T17:29:08 2023-09-07T17:29:09    RUNNING    compute 
+644339.inte+ interacti+            2023-09-07T17:29:09 2023-09-07T17:29:09    RUNNING            
+644339.exte+     extern            2023-09-07T17:29:09 2023-09-07T17:29:09    RUNNING            
+644341       run.ou.ca+     925656 2023-09-07T17:35:19 2023-09-07T17:35:19    RUNNING        gpu 
+644341.batch      batch            2023-09-07T17:35:19 2023-09-07T17:35:19    RUNNING            
+644341.exte+     extern            2023-09-07T17:35:19 2023-09-07T17:35:19    RUNNING            
+644342       run.ou.ca+     925657 2023-09-07T17:35:22             Unknown    PENDING        gpu 
+644343       run.wiene+     925656 2023-09-07T17:35:29             Unknown    PENDING        gpu 
+644344       run.wiene+     925657 2023-09-07T17:35:32             Unknown    PENDING        gpu 

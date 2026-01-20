@@ -1,0 +1,1 @@
+jupyter nbconvert --to script train.nnet.summarizer.ipynb --stdout > train_nnet_summarizer.py

@@ -1,0 +1,10 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+guidedABC.zip
+abc/results
+regression/cpu models
+*.bak
+regression/*.cnn.model
+simulations/*
