@@ -10,8 +10,6 @@ source("wiener/summary.R")
 source("wiener/simulation.R")
 
 # Setup text alerts
-Sys.setenv(TWILIO_SID = "ACbc41d7754149498b93439d3fc04b2d28")
-Sys.setenv(TWILIO_TOKEN = "ed3d3e34d23f62edf68d3c0e81bb4304")
 Sys.setenv(to_number = "+447729041406")
 Sys.setenv(from_number = "+447480488566")
 
